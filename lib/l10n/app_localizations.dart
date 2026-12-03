@@ -887,7 +887,7 @@ abstract class AppLocalizations {
   /// No description provided for @copyright.
   ///
   /// In id, this message translates to:
-  /// **'Â© 2024 EduVolt. All rights reserved.'**
+  /// **'© 2024 EduVolt. All rights reserved.'**
   String get copyright;
 
   /// No description provided for @cancel.
@@ -1037,7 +1037,7 @@ abstract class AppLocalizations {
   /// No description provided for @loginSubtitle.
   ///
   /// In id, this message translates to:
-  /// **'Belajar listrik jadi seru âš¡'**
+  /// **'Belajar listrik jadi seru ⚡'**
   String get loginSubtitle;
 
   /// No description provided for @tidakAdaSoal.
@@ -1403,7 +1403,7 @@ abstract class AppLocalizations {
   /// No description provided for @semuaTugasSelesai.
   ///
   /// In id, this message translates to:
-  /// **'Semua Tugas Selesai! ðŸŽ‰'**
+  /// **'Semua Tugas Selesai! 🎉'**
   String get semuaTugasSelesai;
 
   /// No description provided for @tidakAdaTugasTertunda.
@@ -2387,7 +2387,7 @@ abstract class AppLocalizations {
   /// No description provided for @rcReadingText.
   ///
   /// In id, this message translates to:
-  /// **'â€¢ 4 Gelang: Digit 1, Digit 2, Pengali, Toleransi\\nâ€¢ 5 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi\\nâ€¢ 6 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi, Koef. Suhu\\n\\nContoh 220 Î© Â±5%: Merah (2) - Merah (2) - Cokelat (Ã—10) - Emas (Â±5%)'**
+  /// **'• 4 Gelang: Digit 1, Digit 2, Pengali, Toleransi\\n• 5 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi\\n• 6 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi, Koef. Suhu\\n\\nContoh 220 Ω ±5%: Merah (2) - Merah (2) - Cokelat (×10) - Emas (±5%)'**
   String get rcReadingText;
 
   /// No description provided for @rcBandDigit.
@@ -2447,7 +2447,7 @@ abstract class AppLocalizations {
   /// No description provided for @ohmResistance.
   ///
   /// In id, this message translates to:
-  /// **'Hambatan: {r} Î©'**
+  /// **'Hambatan: {r} Ω'**
   String ohmResistance(Object r);
 
   /// No description provided for @ohmCurrent.
@@ -2633,7 +2633,7 @@ abstract class AppLocalizations {
   /// No description provided for @sensorTemperature.
   ///
   /// In id, this message translates to:
-  /// **'Suhu: {t} Â°C'**
+  /// **'Suhu: {t} °C'**
   String sensorTemperature(Object t);
 
   /// No description provided for @sensorHumidity.
@@ -2801,19 +2801,19 @@ abstract class AppLocalizations {
   /// No description provided for @sensorDht11Desc.
   ///
   /// In id, this message translates to:
-  /// **'Mengukur suhu & kelembapan udara. Jika suhu > 30Â°C, kipas pendingin menyala.'**
+  /// **'Mengukur suhu & kelembapan udara. Jika suhu > 30°C, kipas pendingin menyala.'**
   String get sensorDht11Desc;
 
   /// No description provided for @sensorDht11Panel.
   ///
   /// In id, this message translates to:
-  /// **'Suhu (20Â°C - 40Â°C) & Kelembapan (0% - 100%)'**
+  /// **'Suhu (20°C - 40°C) & Kelembapan (0% - 100%)'**
   String get sensorDht11Panel;
 
   /// No description provided for @sensorDht11Status.
   ///
   /// In id, this message translates to:
-  /// **'Suhu: {t}Â°C | Kelembapan: {h}%'**
+  /// **'Suhu: {t}°C | Kelembapan: {h}%'**
   String sensorDht11Status(Object h, Object t);
 
   /// No description provided for @sensorDht11FanOn.
@@ -2897,13 +2897,13 @@ abstract class AppLocalizations {
   /// No description provided for @motorInputA0.
   ///
   /// In id, this message translates to:
-  /// **'A0 â†’ Output'**
+  /// **'A0 → Output'**
   String get motorInputA0;
 
   /// No description provided for @motorInputD2D3.
   ///
   /// In id, this message translates to:
-  /// **'D2/D3 â†’ Output'**
+  /// **'D2/D3 → Output'**
   String get motorInputD2D3;
 
   /// No description provided for @motorDcForward.
@@ -2987,7 +2987,7 @@ abstract class AppLocalizations {
   /// No description provided for @motorInputAnalog.
   ///
   /// In id, this message translates to:
-  /// **'Analog input (ADC 0â€“1023)'**
+  /// **'Analog input (ADC 0–1023)'**
   String get motorInputAnalog;
 
   /// No description provided for @motorInputDigital.
@@ -3017,7 +3017,7 @@ abstract class AppLocalizations {
   /// No description provided for @motorServoSweepLabel.
   ///
   /// In id, this message translates to:
-  /// **'Mode Sweep (0Â° â†” 180Â°)'**
+  /// **'Mode Sweep (0° ↔ 180°)'**
   String get motorServoSweepLabel;
 
   /// No description provided for @motorServoSweepSubtitle.
@@ -3053,7 +3053,7 @@ abstract class AppLocalizations {
   /// No description provided for @stepperRotorView.
   ///
   /// In id, this message translates to:
-  /// **'Rotor ({angle}Â°/step)'**
+  /// **'Rotor ({angle}°/step)'**
   String stepperRotorView(Object angle);
 
   /// No description provided for @stepperOutputShaft.
@@ -3077,19 +3077,19 @@ abstract class AppLocalizations {
   /// No description provided for @stepperHalfRev.
   ///
   /// In id, this message translates to:
-  /// **'Â½ Putaran (180Â°)'**
+  /// **'½ Putaran (180°)'**
   String get stepperHalfRev;
 
   /// No description provided for @stepperFullRev.
   ///
   /// In id, this message translates to:
-  /// **'1 Putaran (360Â°)'**
+  /// **'1 Putaran (360°)'**
   String get stepperFullRev;
 
   /// No description provided for @stepperResetZero.
   ///
   /// In id, this message translates to:
-  /// **'Reset 0Â°'**
+  /// **'Reset 0°'**
   String get stepperResetZero;
 
   /// No description provided for @stepperAutoRunLabel.
@@ -3107,13 +3107,13 @@ abstract class AppLocalizations {
   /// No description provided for @stepperDirCw.
   ///
   /// In id, this message translates to:
-  /// **'CW â†»'**
+  /// **'CW ⇒'**
   String get stepperDirCw;
 
   /// No description provided for @stepperDirCcw.
   ///
   /// In id, this message translates to:
-  /// **'CCW â†º'**
+  /// **'CCW ↘'**
   String get stepperDirCcw;
 
   /// No description provided for @telemetryTitle.
@@ -3137,7 +3137,7 @@ abstract class AppLocalizations {
   /// No description provided for @telemetryStepSequence.
   ///
   /// In id, this message translates to:
-  /// **'4-Coil Step Sequence (IN1â€“IN4)'**
+  /// **'4-Coil Step Sequence (IN1–IN4)'**
   String get telemetryStepSequence;
 
   /// No description provided for @telemetryActualAngle.
@@ -3281,7 +3281,7 @@ abstract class AppLocalizations {
   /// No description provided for @ohmCalcResistanceUnit.
   ///
   /// In id, this message translates to:
-  /// **'Ohm (Î©)'**
+  /// **'Ohm (Ω)'**
   String get ohmCalcResistanceUnit;
 
   /// No description provided for @ohmCalcAutoResult.
@@ -4553,7 +4553,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeAllCompleted.
   ///
   /// In id, this message translates to:
-  /// **'Semua materi selesai ðŸŽ‰'**
+  /// **'Semua materi selesai 🎉'**
   String get homeAllCompleted;
 
   /// No description provided for @homeSubtitleDone.
@@ -4637,7 +4637,7 @@ abstract class AppLocalizations {
   /// No description provided for @levelCaption.
   ///
   /// In id, this message translates to:
-  /// **'{totalMateri} materi â€¢ {totalMinutes} menit'**
+  /// **'{totalMateri} materi • {totalMinutes} menit'**
   String levelCaption(Object totalMateri, Object totalMinutes);
 
   /// No description provided for @levelCaptionEmpty.
@@ -4943,19 +4943,19 @@ abstract class AppLocalizations {
   /// No description provided for @materiL1L1PosttestQQ1Option1.
   ///
   /// In id, this message translates to:
-  /// **'V = I Ã— R'**
+  /// **'V = I × R'**
   String get materiL1L1PosttestQQ1Option1;
 
   /// No description provided for @materiL1L1PosttestQQ1Option2.
   ///
   /// In id, this message translates to:
-  /// **'R = V Ã— I'**
+  /// **'R = V × I'**
   String get materiL1L1PosttestQQ1Option2;
 
   /// No description provided for @materiL1L1PosttestQQ1Option3.
   ///
   /// In id, this message translates to:
-  /// **'I = V Ã— R'**
+  /// **'I = V × R'**
   String get materiL1L1PosttestQQ1Option3;
 
   /// No description provided for @materiL1L1PosttestQQ1Question.
@@ -5699,13 +5699,13 @@ abstract class AppLocalizations {
   /// No description provided for @materiL3L3PretestQQ1Option0.
   ///
   /// In id, this message translates to:
-  /// **'D0â€“D13'**
+  /// **'D0–D13'**
   String get materiL3L3PretestQQ1Option0;
 
   /// No description provided for @materiL3L3PretestQQ1Option1.
   ///
   /// In id, this message translates to:
-  /// **'A0â€“A5'**
+  /// **'A0–A5'**
   String get materiL3L3PretestQQ1Option1;
 
   /// No description provided for @materiL3L3PretestQQ1Option2.
@@ -5723,49 +5723,49 @@ abstract class AppLocalizations {
   /// No description provided for @materiL3L3PretestQQ2Option0.
   ///
   /// In id, this message translates to:
-  /// **'0â€“100'**
+  /// **'0–100'**
   String get materiL3L3PretestQQ2Option0;
 
   /// No description provided for @materiL3L3PretestQQ2Option1.
   ///
   /// In id, this message translates to:
-  /// **'0â€“255'**
+  /// **'0–255'**
   String get materiL3L3PretestQQ2Option1;
 
   /// No description provided for @materiL3L3PretestQQ2Option2.
   ///
   /// In id, this message translates to:
-  /// **'0â€“1023'**
+  /// **'0–1023'**
   String get materiL3L3PretestQQ2Option2;
 
   /// No description provided for @materiL3L3PretestQQ2Option3.
   ///
   /// In id, this message translates to:
-  /// **'0â€“5'**
+  /// **'0–5'**
   String get materiL3L3PretestQQ2Option3;
 
   /// No description provided for @materiL3L3PretestQQ3Option0.
   ///
   /// In id, this message translates to:
-  /// **'0â€“100'**
+  /// **'0–100'**
   String get materiL3L3PretestQQ3Option0;
 
   /// No description provided for @materiL3L3PretestQQ3Option1.
   ///
   /// In id, this message translates to:
-  /// **'0â€“255'**
+  /// **'0–255'**
   String get materiL3L3PretestQQ3Option1;
 
   /// No description provided for @materiL3L3PretestQQ3Option2.
   ///
   /// In id, this message translates to:
-  /// **'0â€“1023'**
+  /// **'0–1023'**
   String get materiL3L3PretestQQ3Option2;
 
   /// No description provided for @materiL3L3PretestQQ3Option3.
   ///
   /// In id, this message translates to:
-  /// **'0â€“5'**
+  /// **'0–5'**
   String get materiL3L3PretestQQ3Option3;
 
   /// No description provided for @materiL3L3PretestQQ4Option0.
@@ -6221,19 +6221,19 @@ abstract class AppLocalizations {
   /// No description provided for @materiL5L5PosttestQQ2Option0.
   ///
   /// In id, this message translates to:
-  /// **'â‰¤ 28 Â°C'**
+  /// **'â‰¤ 28 °C'**
   String get materiL5L5PosttestQQ2Option0;
 
   /// No description provided for @materiL5L5PosttestQQ2Option1.
   ///
   /// In id, this message translates to:
-  /// **'â‰¥ 30 Â°C'**
+  /// **'â‰¥ 30 °C'**
   String get materiL5L5PosttestQQ2Option1;
 
   /// No description provided for @materiL5L5PosttestQQ2Option2.
   ///
   /// In id, this message translates to:
-  /// **'Tepat 29 Â°C'**
+  /// **'Tepat 29 °C'**
   String get materiL5L5PosttestQQ2Option2;
 
   /// No description provided for @materiL5L5PosttestQQ2Option3.

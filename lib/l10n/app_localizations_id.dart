@@ -423,7 +423,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get copyright => 'Â© 2024 EduVolt. All rights reserved.';
+  String get copyright => '© 2024 EduVolt. All rights reserved.';
 
   @override
   String get cancel => 'Batal';
@@ -504,7 +504,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get loginSubtitle => 'Belajar listrik jadi seru âš¡';
+  String get loginSubtitle => 'Belajar listrik jadi seru ⚡';
 
   @override
   String get tidakAdaSoal => 'Tidak ada soal tersedia';
@@ -696,7 +696,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Tugas yang diselesaikan akan muncul di sini.';
 
   @override
-  String get semuaTugasSelesai => 'Semua Tugas Selesai! ðŸŽ‰';
+  String get semuaTugasSelesai => 'Semua Tugas Selesai! 🎉';
 
   @override
   String get tidakAdaTugasTertunda => 'Tidak ada tugas yang tertunda.';
@@ -1239,7 +1239,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get rcReadingText =>
-      'â€¢ 4 Gelang: Digit 1, Digit 2, Pengali, Toleransi\\nâ€¢ 5 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi\\nâ€¢ 6 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi, Koef. Suhu\\n\\nContoh 220 Î© Â±5%: Merah (2) - Merah (2) - Cokelat (Ã—10) - Emas (Â±5%)';
+      '• 4 Gelang: Digit 1, Digit 2, Pengali, Toleransi\\n• 5 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi\\n• 6 Gelang: Digit 1, Digit 2, Digit 3, Pengali, Toleransi, Koef. Suhu\\n\\nContoh 220 Ω ±5%: Merah (2) - Merah (2) - Cokelat (×10) - Emas (±5%)';
 
   @override
   String rcBandDigit(Object n) {
@@ -1281,7 +1281,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String ohmResistance(Object r) {
-    return 'Hambatan: $r Î©';
+    return 'Hambatan: $r Ω';
   }
 
   @override
@@ -1386,7 +1386,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String sensorTemperature(Object t) {
-    return 'Suhu: $t Â°C';
+    return 'Suhu: $t °C';
   }
 
   @override
@@ -1489,15 +1489,14 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get sensorDht11Desc =>
-      'Mengukur suhu & kelembapan udara. Jika suhu > 30Â°C, kipas pendingin menyala.';
+      'Mengukur suhu & kelembapan udara. Jika suhu > 30°C, kipas pendingin menyala.';
 
   @override
-  String get sensorDht11Panel =>
-      'Suhu (20Â°C - 40Â°C) & Kelembapan (0% - 100%)';
+  String get sensorDht11Panel => 'Suhu (20°C - 40°C) & Kelembapan (0% - 100%)';
 
   @override
   String sensorDht11Status(Object h, Object t) {
-    return 'Suhu: $tÂ°C | Kelembapan: $h%';
+    return 'Suhu: $t°C | Kelembapan: $h%';
   }
 
   @override
@@ -1543,10 +1542,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get motorSketchTitle => 'PRATINJAU SKETCH ARDUINO LANGSUNG';
 
   @override
-  String get motorInputA0 => 'A0 â†’ Output';
+  String get motorInputA0 => 'A0 → Output';
 
   @override
-  String get motorInputD2D3 => 'D2/D3 â†’ Output';
+  String get motorInputD2D3 => 'D2/D3 → Output';
 
   @override
   String get motorDcForward => 'Maju (CW)';
@@ -1592,7 +1591,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get motorInputDeviceTitle => 'PERANGKAT INPUT';
 
   @override
-  String get motorInputAnalog => 'Analog input (ADC 0â€“1023)';
+  String get motorInputAnalog => 'Analog input (ADC 0–1023)';
 
   @override
   String get motorInputDigital => 'Digital input (HIGH/LOW)';
@@ -1608,7 +1607,7 @@ class AppLocalizationsId extends AppLocalizations {
       'PRESET SUDUT & LANGKAH (TAHAN UNTUK REPEAT)';
 
   @override
-  String get motorServoSweepLabel => 'Mode Sweep (0Â° â†” 180Â°)';
+  String get motorServoSweepLabel => 'Mode Sweep (0° ↔ 180°)';
 
   @override
   String get motorServoSweepSubtitle =>
@@ -1628,7 +1627,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String stepperRotorView(Object angle) {
-    return 'Rotor ($angleÂ°/step)';
+    return 'Rotor ($angle°/step)';
   }
 
   @override
@@ -1641,13 +1640,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get stepperModeHalfStep => 'Mode: Half-Step (8)';
 
   @override
-  String get stepperHalfRev => 'Â½ Putaran (180Â°)';
+  String get stepperHalfRev => '½ Putaran (180°)';
 
   @override
-  String get stepperFullRev => '1 Putaran (360Â°)';
+  String get stepperFullRev => '1 Putaran (360°)';
 
   @override
-  String get stepperResetZero => 'Reset 0Â°';
+  String get stepperResetZero => 'Reset 0°';
 
   @override
   String stepperAutoRunLabel(Object dir) {
@@ -1659,10 +1658,10 @@ class AppLocalizationsId extends AppLocalizations {
       'Melangkah kontinu dengan kecepatan terpilih';
 
   @override
-  String get stepperDirCw => 'CW â†»';
+  String get stepperDirCw => 'CW ⇒';
 
   @override
-  String get stepperDirCcw => 'CCW â†º';
+  String get stepperDirCcw => 'CCW ↘';
 
   @override
   String get telemetryTitle => 'TELEMETRY & OSCILLOSCOPE';
@@ -1674,7 +1673,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get telemetryPwmDc => 'PWM ~490 Hz (Pin D5)';
 
   @override
-  String get telemetryStepSequence => '4-Coil Step Sequence (IN1â€“IN4)';
+  String get telemetryStepSequence => '4-Coil Step Sequence (IN1–IN4)';
 
   @override
   String get telemetryActualAngle => 'Sudut Aktual';
@@ -1746,7 +1745,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get ohmCalcCurrentUnit => 'Ampere (A)';
 
   @override
-  String get ohmCalcResistanceUnit => 'Ohm (Î©)';
+  String get ohmCalcResistanceUnit => 'Ohm (Ω)';
 
   @override
   String get ohmCalcAutoResult => 'Hasil otomatis';
@@ -2437,7 +2436,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get homeAllCompleted => 'Semua materi selesai ðŸŽ‰';
+  String get homeAllCompleted => 'Semua materi selesai 🎉';
 
   @override
   String homeSubtitleDone(Object level) {
@@ -2494,7 +2493,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String levelCaption(Object totalMateri, Object totalMinutes) {
-    return '$totalMateri materi â€¢ $totalMinutes menit';
+    return '$totalMateri materi • $totalMinutes menit';
   }
 
   @override
@@ -2654,13 +2653,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get materiL1L1PosttestQQ1Option0 => 'V = I / R';
 
   @override
-  String get materiL1L1PosttestQQ1Option1 => 'V = I Ã— R';
+  String get materiL1L1PosttestQQ1Option1 => 'V = I × R';
 
   @override
-  String get materiL1L1PosttestQQ1Option2 => 'R = V Ã— I';
+  String get materiL1L1PosttestQQ1Option2 => 'R = V × I';
 
   @override
-  String get materiL1L1PosttestQQ1Option3 => 'I = V Ã— R';
+  String get materiL1L1PosttestQQ1Option3 => 'I = V × R';
 
   @override
   String get materiL1L1PosttestQQ1Question => 'Rumus hukum Ohm adalah...';
@@ -3032,10 +3031,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get materiL3L3PosttestTitle => 'Post-Test Level 3';
 
   @override
-  String get materiL3L3PretestQQ1Option0 => 'D0â€“D13';
+  String get materiL3L3PretestQQ1Option0 => 'D0–D13';
 
   @override
-  String get materiL3L3PretestQQ1Option1 => 'A0â€“A5';
+  String get materiL3L3PretestQQ1Option1 => 'A0–A5';
 
   @override
   String get materiL3L3PretestQQ1Option2 => 'RX/TX';
@@ -3044,28 +3043,28 @@ class AppLocalizationsId extends AppLocalizations {
   String get materiL3L3PretestQQ1Option3 => 'RESET';
 
   @override
-  String get materiL3L3PretestQQ2Option0 => '0â€“100';
+  String get materiL3L3PretestQQ2Option0 => '0–100';
 
   @override
-  String get materiL3L3PretestQQ2Option1 => '0â€“255';
+  String get materiL3L3PretestQQ2Option1 => '0–255';
 
   @override
-  String get materiL3L3PretestQQ2Option2 => '0â€“1023';
+  String get materiL3L3PretestQQ2Option2 => '0–1023';
 
   @override
-  String get materiL3L3PretestQQ2Option3 => '0â€“5';
+  String get materiL3L3PretestQQ2Option3 => '0–5';
 
   @override
-  String get materiL3L3PretestQQ3Option0 => '0â€“100';
+  String get materiL3L3PretestQQ3Option0 => '0–100';
 
   @override
-  String get materiL3L3PretestQQ3Option1 => '0â€“255';
+  String get materiL3L3PretestQQ3Option1 => '0–255';
 
   @override
-  String get materiL3L3PretestQQ3Option2 => '0â€“1023';
+  String get materiL3L3PretestQQ3Option2 => '0–1023';
 
   @override
-  String get materiL3L3PretestQQ3Option3 => '0â€“5';
+  String get materiL3L3PretestQQ3Option3 => '0–5';
 
   @override
   String get materiL3L3PretestQQ4Option0 => 'map()';
@@ -3293,13 +3292,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get materiL5L5PosttestQQ1Option3 => 'Mengganti sensor';
 
   @override
-  String get materiL5L5PosttestQQ2Option0 => 'â‰¤ 28 Â°C';
+  String get materiL5L5PosttestQQ2Option0 => 'â‰¤ 28 °C';
 
   @override
-  String get materiL5L5PosttestQQ2Option1 => 'â‰¥ 30 Â°C';
+  String get materiL5L5PosttestQQ2Option1 => 'â‰¥ 30 °C';
 
   @override
-  String get materiL5L5PosttestQQ2Option2 => 'Tepat 29 Â°C';
+  String get materiL5L5PosttestQQ2Option2 => 'Tepat 29 °C';
 
   @override
   String get materiL5L5PosttestQQ2Option3 => 'Tidak terbaca';

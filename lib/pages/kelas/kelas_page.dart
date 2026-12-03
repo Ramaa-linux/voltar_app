@@ -40,9 +40,21 @@ class KelasPage extends ConsumerWidget {
                 AppSpacing.pagePadding,
                 AppSpacing.lg,
               ),
-              child: Text(
-                context.t("kelasSaya"),
-                style: AppTypography.heading.copyWith(fontWeight: FontWeight.w800),
+              child: Row(
+                children: <Widget>[
+                  Expanded(
+                    child: Text(
+                      context.t("kelasSaya"),
+                      style: AppTypography.heading.copyWith(fontWeight: FontWeight.w800),
+                    ),
+                  ),
+                  VoltButton(
+                    label: context.t("gabungKelas"),
+                    icon: AppIconName.plus,
+                    variant: VoltButtonVariant.primary,
+                    onPressed: () => _showJoinClassDialog(context, ref),
+                  ),
+                ],
               ),
             ),
           ),
@@ -94,6 +106,80 @@ class KelasPage extends ConsumerWidget {
           ),
           const SliverToBoxAdapter(child: SizedBox(height: AppSpacing.navBarClearance)),
         ],
+      ),
+    );
+  }
+
+  Future<void> _showJoinClassDialog(BuildContext context, WidgetRef ref) async {
+    final TextEditingController controller = TextEditingController();
+    bool isLoading = false;
+    final AuthService authService = ref.read(authServiceProvider);
+
+    return showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (dialogContext, setDialogState) => AlertDialog(
+          title: Text(context.t("gabungKelas")),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(
+                context.t("masukkanKodeKelas"),
+                style: AppTypography.bodyMuted,
+              ),
+              const SizedBox(height: AppSpacing.md),
+              TextField(
+                controller: controller,
+                decoration: InputDecoration(
+                  labelText: context.t("kodeKelas"),
+                  hintText: context.t("classCodeHint"),
+                  border: const OutlineInputBorder(),
+                ),
+                textCapitalization: TextCapitalization.characters,
+                maxLength: 6,
+                enabled: !isLoading,
+              ),
+            ],
+          ),
+          actions: <Widget>[
+            TextButton(
+              onPressed: isLoading ? null : () => Navigator.of(dialogContext).pop(),
+              child: Text(context.t("btnCancel")),
+            ),
+            VoltButton(
+              label: context.t("btnJoinClass"),
+              variant: VoltButtonVariant.primary,
+              onPressed: isLoading
+                  ? null
+                  : () async {
+                      final String code = controller.text.trim().toUpperCase();
+                      if (code.isEmpty) return;
+
+                      setDialogState(() => isLoading = true);
+
+                      try {
+                        await authService.joinClass(code);
+                        if (dialogContext.mounted) {
+                          Navigator.of(dialogContext).pop();
+                          if (context.mounted) {
+                            showVoltSnackBar(context, context.t("kelasJoinSuccess"));
+                          }
+                        }
+                      } on AuthException catch (e) {
+                        if (dialogContext.mounted) {
+                          showVoltSnackBar(dialogContext, e.message);
+                        }
+                      } finally {
+                        if (dialogContext.mounted) {
+                          setDialogState(() => isLoading = false);
+                        }
+                      }
+                    },
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -329,34 +415,24 @@ class _KelasCard extends StatelessWidget {
             Row(
               children: <Widget>[
                 Expanded(
-                  child: OutlinedButton.icon(
+                  child: VoltButton(
+                    label: context.t("lihatDetail"),
+                    icon: AppIconName.info,
+                    variant: VoltButtonVariant.secondary,
+                    fullWidth: true,
                     onPressed: onTap,
-                    icon: const AppIcon(AppIconName.info, size: 16),
-                    label: Text(context.t("lihatDetail")),
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.primary,
-                      side: BorderSide(color: AppColors.primary),
-                      padding: const EdgeInsets.symmetric(
-                        vertical: AppSpacing.md,
-                      ),
-                    ),
                   ),
                 ),
-                const SizedBox(width: AppSpacing.md),
+                const SizedBox(width: AppSpacing.sm),
                 Expanded(
-                  child: ElevatedButton.icon(
+                  child: VoltButton(
+                    label: context.t("tugasDanAbsen"),
+                    icon: AppIconName.checkSquare,
+                    variant: VoltButtonVariant.primary,
+                    fullWidth: true,
                     onPressed: () {
                       // Future: navigate to tugas/absen for this class
                     },
-                    icon: const AppIcon(AppIconName.checkSquare, size: 16),
-                    label: Text(context.t("tugasDanAbsen")),
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: AppColors.primary,
-                      foregroundColor: Colors.white,
-                      padding: const EdgeInsets.symmetric(
-                        vertical: AppSpacing.md,
-                      ),
-                    ),
                   ),
                 ),
               ],
