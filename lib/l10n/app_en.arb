@@ -621,7 +621,7 @@
   "gameGuessLevel": "Level {level}",
   "gameCircuitRushChipShort": "Short Circuit!",
   "gameCircuitRushReadyDesc": "Tap screen to jump over resistor gaps and collect volt coins!",
-  "simulasiTitle": "Simulasi",
+  "simulasiTitle": "Simulation",
   "simulasiNewProject": "Open New Project",
   "simulasiExistingProjects": "Existing Projects",
   "simulasiLedBlinkerTitle": "LED Blinker",

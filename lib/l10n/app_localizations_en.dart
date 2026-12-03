@@ -2043,7 +2043,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Tap screen to jump over resistor gaps and collect volt coins!';
 
   @override
-  String get simulasiTitle => 'Simulasi';
+  String get simulasiTitle => 'Simulation';
 
   @override
   String get simulasiNewProject => 'Open New Project';
